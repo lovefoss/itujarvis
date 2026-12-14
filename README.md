@@ -9,6 +9,10 @@ Uygulama kotlin ile tamamen android için yazıldı. iOS'u ileride düşüneceğ
 
 --- 
 
+### GİZLİLİK VE GÜVENLİK
+
+Bu uygulama gizlilik ve güvenliğe önem verir. 
+
 **GİZLİLİK**
 
 ITU Jarvis kullanıcı verisini sadece kullanıcının cihazında tutar. Mahrem verileri ise cihazda şifreleyip tutar, kişilerin verileri üçüncü parti hiçbir yere verilmez, satılmaz, reklam ve pazarlama amaçlı kullanılmaz, hatta bu uygulamanın yazılma amacı buna tamamen terstir.
